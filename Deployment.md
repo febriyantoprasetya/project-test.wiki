@@ -4,6 +4,7 @@ Deployment Odoo terdiri dari 3 komponen:
 2. Odoo: Application Server
 3. Postgresql: Database Server
 4. Certbot: Certificate Manager for Let's Encrypt Free SSL (Optional)
+5. Dozzle: Web Based Docker Container Log Viewer (Optional)
 
 ## Requirements
 ### Software
@@ -53,9 +54,23 @@ Instalasi dapat dilakukan dengan mengikuti instruksi dari dokumentasi resmi Dock
 >       - sessions
 >     - postgresql
 
-2. Letakkan file pada langkah nomor 1 ke dalam folder yang diinginkan sebagai working directory, misalnya: `/home/ubuntu/kororo`
+2. Letakkan file pada langkah nomor 1 ke dalam folder yang diinginkan sebagai working directory, misalnya: `/home/ubuntu/`
 3. Masuk ke dalam working directory: `~$ cd /home/ubuntu/kororo`
 4. Update ownership folder data odoo: `~/kororo$ sudo chown -R 101.101 data/odoo`
-5. Update file docker-compose.yml sesuai kebutuhan.<br>
-Environment variables:
-> * POSTGRES_PASSWORD
+5. Update file _docker-compose.yml_ sesuai kebutuhan.<br>
+Environment variables berikut akan digunakan oleh postgresql untuk inisialisasi database:
+> * _POSTGRES_USER_ username untuk super user postgresql
+> * _POSTGRES_PASSWORD_ password untuk super user postgresql
+> * _INIT_ODOO_DB_USER_ username untuk odoo database
+> * _INIT_ODOO_DB_NAME_ password untuk odoo database
+> * _INIT_ODOO_DB_PASSWORD_ nama database untuk odoo database
+6. Update file `apps/odoo/conf/odoo.conf` sesuai kebutuhan.<br>
+> * _admin_passwd_ master password odoo, digunakan untuk mengelola database odoo seperti create/delete/backup/restore.
+> * _db_host_ host postgresql server
+> * _db_user_ username postgresql untuk odoo
+> * _db_password_ password postgresql untuk odoo
+> * _db_name_ nama database postgresql untuk odoo
+> * _
+> * _
+> * _
+> * _
