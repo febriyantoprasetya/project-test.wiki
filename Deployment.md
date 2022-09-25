@@ -47,7 +47,7 @@ Docker Engine installation can be done by following the instructions from the of
 
 ### Deploy Odoo
 #### Configuration Files
-1. Download required files to deploy Odoo Kororo. [Google Drive](#)
+1. Download required files to deploy Odoo Kororo. [Google Drive](https://drive.google.com/file/d/1h9PKH3D9mRpJOFVAggGfrmx_Xxk-tgYD/view?usp=sharing) (zip pass: `kororo_conf22`)
 
    File & folder structure:
     > - **kororo**
