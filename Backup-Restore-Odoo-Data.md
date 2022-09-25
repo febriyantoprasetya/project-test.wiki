@@ -1,3 +1,11 @@
+## Summary
+Odoo backup only includes data only (filestore & database data) and can be done via Web UI or CLI.
+
+Usually developers do backups via the web for reproducing issue in their local, while backups via CLI can be used for automated backups using cron.
+
+It is recommended to move the backup data out of the server, for example moving to s3 or nfs storage.
+
+
 ## Backup/Restore Via Web UI
 Backup/Restore can be done in this page [Odoo Database Manager](https://central.kororo.network/web/database/manager)
 
