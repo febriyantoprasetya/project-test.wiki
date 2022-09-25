@@ -1,3 +1,9 @@
+## Table of Contents
+* [Summary](#summary)
+* [Backup/Restore Via Web UI](#backuprestore-via-web-ui)
+* [Backup via CLI](#backup-via-cli)
+* [Restore via CLI](#restore-via-cli)
+
 ## Summary
 Odoo backup only includes data only (filestore & database data) and can be done via Web UI or CLI.
 
